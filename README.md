@@ -9,7 +9,7 @@ I'm a Product Manager working across SaaS and digital platforms on web and mobil
 ✅ **In 2025:** I joined BuyLocal Africa as Product Manager and took an ecommerce and delivery management product from discovery to launch on both the App Store and Google Play 🛒
 
 ✅ **Currently:** Living in Sweden 🇸🇪 and levelling up on a few fronts at once:
-- 🤖 **Building with AI:** I use Claude and Claude Code daily for brainstorming, research and prototyping. At the FirstBlock-athon in Stockholm, I designed the UX flows, built the prototype and pitched our solution to UNICEF's challenge.
+- 🤖 **Building with AI:** I use them daily for brainstorming, research and prototyping. Among others, at the FirstBlock-athon in Stockholm, I designed the UX flows, built the prototype and pitched our solution to UNICEF's challenge.
 - 📊 Sharpening my product analytics through the Google Data Analytics Professional Certificate
 - 🎓 Preparing for a Master's in ERP and Information Systems (Autumn 2027 intake)
 - 🗣️ Learning Swedish at SFI (my fika vocabulary is excellent, my grammar is still loading ☕)
